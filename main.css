@@ -1,0 +1,79 @@
+body{
+    width: 100vw;
+    height: 100vh;
+}
+
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+nav{
+    display: flex;
+    width: 100vw;
+    background-color: black;
+    height: fit-content;
+    text-align: center;
+    color: white;
+    justify-content: center;
+}
+
+.nav_p_not_unlocked {
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+    height: 100%;
+    background-color: rgb(36, 35, 35);
+    opacity: 0.3;
+    color: white;
+    font-size: large;
+}
+
+nav > button{
+    width: 20%;
+    height: 40%;
+}
+
+header > section {
+    justify-content: center;
+    text-align: center;
+    background-color: yellow;
+}
+
+.sekcja-main{
+    display: flex;
+    height: 35%;
+}
+
+.article_p_not_unlocked {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 85%;
+    height: 50%;
+    background-color: rgb(36, 35, 35);
+    opacity: 0.3;
+    color: white;
+    font-size: large;
+}
+
+.aside_p_not_unlocked{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    width: 15%;
+    justify-self: flex-start;
+    height: 100%;
+    background-color: rgb(36, 35, 35);
+    opacity: 0.3;
+    color: white;
+    font-size: large;
+}
+
+.article_p_not_unlocked > button{
+    max-width: 10%;
+    max-height: 5%;
+}
