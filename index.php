@@ -89,15 +89,16 @@
                 if (in_array(1, $_SESSION["Upgrades"])) {
                     echo "<section id='xd'><p>ELEMENT - ZBUDOWANY <br>Bonus do kliknięć: +2</section>";
                 } else {
-                    echo "<section id='xd'>
-                        <p class='nav_p_not_unlocked'>ULEPSZENIE #1 - NAWIGACJA <br><br>Nie odbłokowałeś tego elementu: <br>Koszt: 100 MONET <br>Bonus do kliknięć: +2
-                            <form action='index.php' method='POST'>
+                    echo "
+                    <form action='index.php' method='POST' id='form1'>
+                        <section id='xd'>
+                            <p class='nav_p_not_unlocked'>ULEPSZENIE #1 - NAWIGACJA <br><br>Nie odbłokowałeś tego elementu: <br>Koszt: 100 MONET <br>Bonus do kliknięć: +2
                                 <label for='increase_points'>
                                     <button class=ulepsz_p_nav name=ulepsz_p_nav>KLIKNIJ, ABY ZAKUPIĆ</button>
                                 </label>
-                            </form>
-                        </p>
-                    </section>";
+                            </p>
+                        </section>
+                    </form>";
                 }
             ?>
         </nav>
@@ -115,9 +116,9 @@
             echo "<br></br>";
             
             if (in_array(3, $_SESSION["Upgrades"])) {
-                echo "<section id='xd'><p>ELEMENT - ZBUDOWANY <br>Bonus do kliknięć: +3</section>";
+                echo "<section id='xd2'><p>ELEMENT - ZBUDOWANY <br>Bonus do kliknięć: +3</section>";
             } else {
-                echo "<section id='xd'><p class='aside_p_not_unlocked'>ULEPSZENIE #3 - POBOCZNY <br><br>Nie odbłokowałeś tego elementu: <br>Koszt: 600 MONET <br>Bonus do kliknięć: +3</br><form action='index.php' method='POST'><label for='increase_points'><button name=ulepsz_p_aside>KLIKNIJ, ABY ZAKUPIĆ</button></p></form></label></section>";
+                echo "<section id='xd2'><p class='aside_p_not_unlocked'>ULEPSZENIE #3 - POBOCZNY <br><br>Nie odbłokowałeś tego elementu: <br>Koszt: 600 MONET <br>Bonus do kliknięć: +3</br><form action='index.php' method='POST' class='hold'><label for='increase_points'><button name=ulepsz_p_aside class='button1'>KLIKNIJ, ABY ZAKUPIĆ</button></p></form></label></section>";
             }
         ?>
     </section>
