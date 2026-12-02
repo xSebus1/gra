@@ -21,6 +21,7 @@ nav{
 .nav_p_not_unlocked {
     display: flex;
     flex-direction: column;
+    justify-self: center;
     width: 45%;
     height: 100%;
     background-color: rgb(36, 35, 35);
@@ -44,7 +45,8 @@ header > section {
 
 .sekcja-main{
     display: flex;
-    width: 100%;
+    width: 99%;
+    height: 15%;
     background-color: none;
 }
 
@@ -55,7 +57,7 @@ header > section {
     flex-direction: column;
     justify-content: flex-start;
     width: 85%;
-    height: 10%;
+    height: 75%;
     background-color: rgb(36, 35, 35);
     color: white;
     font-size: large;
@@ -63,18 +65,24 @@ header > section {
 
 #xd{
     display: flex;
-    justify-content: center;
     align-items: center;
-    width: 100%;
+    flex-direction: column;
+    width: 99%;
     height: 100%;
 }
 
-.notify-center{
-    justify-self: center;
-    align-content: center;
-    width: 25%;
-    height: 25%;
-    background-color: black;
+#form1{
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+}
+
+.hold{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
 }
 
 .aside_p_not_unlocked{
@@ -82,12 +90,23 @@ header > section {
     align-items: center;
     text-align: center;
     flex-direction: column;
-    width: 15%;
-    justify-self: flex-start;
+    width: 30%;
     height: 100%;
     background-color: rgb(36, 35, 35);
     color: white;
     font-size: large;
+}
+
+#xd2{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 99%;
+    height: 100%;
+}
+
+.button1 {
+    align-content: flex-end;
 }
 
 .empty-handler{
@@ -104,9 +123,13 @@ footer{
     flex-direction: column;
     color: white;
     font-size: larger;
-    height: 15%;
+    height: 10%;
     background-color: rebeccapurple;
     
+}
+
+button {
+    margin-top: 0.5%;
 }
 
 .article_p_not_unlocked > button{
